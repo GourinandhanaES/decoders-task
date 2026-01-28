@@ -11,7 +11,7 @@ import Warning from "@/components/Warning";
 
 export default function Home() {
   return (
-    <div className=" min-h-screen bg-[#f1e5e5]">
+    <div className=" min-h-screen">
       <Navbar/>
       <Banner/>
       <About/>
